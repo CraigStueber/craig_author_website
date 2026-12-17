@@ -13,9 +13,21 @@ export const metadata: Metadata = {
 
 const experience = [
   {
+    company: "Accenture",
+    location: "San Diego, CA",
+    dates: "Oct 2026 – Present",
+    title: "Forward Deployed Engineer Manager",
+    bullets: [
+      "Serve as a Forward Deployed Engineer Manager focused on enterprise AI architecture, agentic systems, and AI-native software engineering.",
+      "Partner with enterprise clients to identify opportunities for AI adoption and translate business challenges into practical, scalable technical solutions.",
+      "Focus on multi-agent architectures, LLM integration, enterprise AI governance, and the development of secure, reliable AI systems.",
+      "Participate in advanced AI training and technical enablement initiatives, including NVIDIA training in model fine-tuning and post-training techniques.",
+    ],
+  },
+  {
     company: "Cigna Healthcare",
     location: "Remote",
-    dates: "June 2026 – Present",
+    dates: "June 2026 – Oct 2026",
     title: "Lead Forward Deployed Engineer",
     note: "Contract",
     bullets: [
