@@ -8,6 +8,10 @@ export const NAV_ITEMS = [
     href: "/blog",
   },
   {
+    label: "Research",
+    href: "/research",
+  },
+  {
     label: "About",
     href: "/about",
   },

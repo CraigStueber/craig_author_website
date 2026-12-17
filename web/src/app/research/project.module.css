@@ -1,0 +1,292 @@
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  line-height: 1.8;
+}
+
+.backLink {
+  display: inline-block;
+  margin-bottom: 32px;
+  color: var(--color-text-secondary, #a1a1a1);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.backLink:hover {
+  color: var(--color-accent, #f59e0b);
+}
+
+.hero {
+  margin-bottom: 48px;
+}
+
+.projectMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary, #a1a1a1);
+}
+
+.hero h1 {
+  max-width: 900px;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  max-width: 850px;
+  font-size: 1.15rem;
+  color: var(--color-text-secondary, #a1a1a1);
+  margin-bottom: 16px;
+}
+
+.author {
+  margin-bottom: 28px;
+}
+
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  color: var(--color-accent, #f59e0b);
+  font-size: 0.75rem;
+}
+
+.primaryButton {
+  display: inline-block;
+  padding: 12px 20px;
+  color: var(--color-accent, #f59e0b);
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.primaryButton:hover {
+  background: var(--color-accent-glow, rgba(245, 158, 11, 0.15));
+}
+
+.question {
+  border-left: 3px solid var(--color-accent, #f59e0b);
+  padding: 16px 24px;
+  margin-bottom: 64px;
+  background: var(--color-surface, #111111);
+}
+
+.question h2 {
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  line-height: 1.5;
+}
+
+.section {
+  margin-bottom: 64px;
+}
+
+.section > h2,
+.journalCallout h2 {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+}
+
+.section p,
+.journalCallout p {
+  color: var(--color-text-secondary, #a1a1a1);
+  margin-bottom: 20px;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  margin: 28px 0;
+}
+
+.experimentTable {
+  width: 100%;
+  min-width: 500px;
+  border-collapse: collapse;
+}
+
+.experimentTable th,
+.experimentTable td {
+  border: 1px solid var(--color-border, #262626);
+  padding: 20px;
+  text-align: left;
+}
+
+.experimentTable thead,
+.experimentTable tbody th {
+  background: var(--color-surface, #111111);
+}
+
+.experimentTable thead th {
+  color: var(--color-accent, #f59e0b);
+}
+
+.featureList {
+  padding-left: 22px;
+  color: var(--color-text-secondary, #a1a1a1);
+}
+
+.featureList li {
+  margin-bottom: 10px;
+}
+
+.featureList li::marker {
+  color: var(--color-accent, #f59e0b);
+}
+
+.cardList {
+  display: grid;
+  gap: 16px;
+}
+
+.card {
+  background: var(--color-surface, #111111);
+  border: 1px solid var(--color-border, #262626);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.card h3 {
+  font-size: 1.15rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.card p {
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.researchNumber {
+  color: var(--color-accent, #f59e0b);
+  font-size: 0.85rem;
+}
+
+.primaryCard {
+  border-color: var(--color-accent, #f59e0b);
+}
+
+.theoryGrid,
+.evaluationGrid {
+  display: grid;
+  gap: 16px;
+  margin: 28px 0;
+}
+
+.theoryGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.evaluationGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.timeline {
+  list-style: none;
+  border-left: 2px solid var(--color-border, #262626);
+  padding-left: 28px;
+  margin: 32px 0;
+}
+
+.timeline li {
+  position: relative;
+  margin-bottom: 28px;
+  color: var(--color-text-secondary, #a1a1a1);
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -34px;
+  top: 10px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-border, #262626);
+}
+
+.activePhase {
+  color: var(--color-text-primary, #ededed) !important;
+}
+
+.timeline .activePhase::before {
+  background: var(--color-accent, #f59e0b);
+}
+
+.activePhase span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--color-accent, #f59e0b);
+}
+
+.journalCallout {
+  padding: 32px;
+  background: var(--color-surface, #111111);
+  border: 1px solid var(--color-accent, #f59e0b);
+  border-radius: 8px;
+}
+.section[id] {
+  scroll-margin-top: 100px;
+}
+
+.completedPhase {
+  display: block;
+  font-size: 0.8rem;
+  color: #22c55e;
+}
+
+.articleLink {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--color-accent, #f59e0b);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.articleLink:hover {
+  text-decoration: underline;
+}
+
+.cardList + .primaryButton {
+  margin-top: 24px;
+}
+@media (max-width: 800px) {
+  .theoryGrid,
+  .evaluationGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 48px 20px;
+  }
+
+  .section {
+    margin-bottom: 48px;
+  }
+
+  .card,
+  .journalCallout {
+    padding: 20px;
+  }
+}
