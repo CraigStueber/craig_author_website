@@ -10,12 +10,12 @@ export const metadata: Metadata = {
 
 // Update these as the research progresses.
 
-const researchStatus = "Dissertation Proposal";
+const researchStatus = "Data Collection";
 
-const currentPhase = 0;
+const currentPhase = 3;
 
 const researchUpdate =
-  "The dissertation proposal is being refined in preparation for committee review and approval. The research methodology, standardized programming tasks, and proposed vulnerability scoring framework have been developed.";
+  "The study has advanced to the data collection phase. Current work focuses on generating AI-produced code artifacts using standardized programming prompts and collecting functionally matched human-written artifacts from historical open-source repositories. These artifacts will form the dataset for the subsequent vulnerability assessment and statistical analysis.";
 
 const researchPhases = [
   "Dissertation proposal development and refinement",
@@ -194,9 +194,10 @@ export default function AIGeneratedCodeSecurityPage() {
         </ol>
 
         <p>
-          Data collection and experimental evaluation have not yet begun.
-          Research findings will be made available following the appropriate
-          academic review and approval processes.
+          Data collection is currently underway. Vulnerability assessment and
+          statistical analysis will follow the completion of the planned dataset
+          of 136 code artifacts. Research findings will be made available
+          following the appropriate academic review and approval processes.
         </p>
       </section>
 

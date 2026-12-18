@@ -26,15 +26,10 @@ const researchProjects = [
   {
     title: "Evaluating the Security of AI-Generated Code",
     category: "Doctoral Dissertation",
-    status: "In Progress",
+    status: "Data Collection",
     description:
       "A quantitative investigation comparing the security of AI-generated and human-written software, examining vulnerability patterns and severity through established security frameworks.",
-    topics: [
-      "AI Security",
-      "Software Engineering",
-      "OWASP",
-      "CVSS",
-    ],
+    topics: ["AI Security", "Software Engineering", "OWASP", "CVSS"],
     href: "/research/ai-generated-code-security",
   },
 ];
@@ -46,49 +41,34 @@ export default function ResearchPage() {
         <h1>Research</h1>
 
         <p className={styles.introduction}>
-          My research explores how artificial intelligence learns,
-          represents, and interacts with the world, with a particular
-          focus on machine understanding, security, and behavioral
-          reliability.
+          My research explores how artificial intelligence learns, represents,
+          and interacts with the world, with a particular focus on machine
+          understanding, security, and behavioral reliability.
         </p>
 
         <p className={styles.introduction}>
           This space documents my ongoing investigations, research
-          methodologies, experimental findings, and the questions
-          that drive them.
+          methodologies, experimental findings, and the questions that drive
+          them.
         </p>
       </header>
 
-      <section
-        className={styles.projects}
-        aria-labelledby="research-projects"
-      >
+      <section className={styles.projects} aria-labelledby="research-projects">
         <h2 id="research-projects">Research Projects</h2>
 
         {researchProjects.map((project) => (
-          <article
-            key={project.href}
-            className={styles.projectCard}
-          >
+          <article key={project.href} className={styles.projectCard}>
             <div className={styles.projectHeader}>
-              <span className={styles.category}>
-                {project.category}
-              </span>
+              <span className={styles.category}>{project.category}</span>
 
-              <span className={styles.status}>
-                {project.status}
-              </span>
+              <span className={styles.status}>{project.status}</span>
             </div>
 
             <h3>
-              <Link href={project.href}>
-                {project.title}
-              </Link>
+              <Link href={project.href}>{project.title}</Link>
             </h3>
 
-            <p className={styles.description}>
-              {project.description}
-            </p>
+            <p className={styles.description}>{project.description}</p>
 
             <ul className={styles.topics}>
               {project.topics.map((topic) => (
@@ -96,10 +76,7 @@ export default function ResearchPage() {
               ))}
             </ul>
 
-            <Link
-              href={project.href}
-              className={styles.projectLink}
-            >
+            <Link href={project.href} className={styles.projectLink}>
               Explore Research →
             </Link>
           </article>
