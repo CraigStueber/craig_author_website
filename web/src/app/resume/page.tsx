@@ -179,11 +179,11 @@ export default function ResumePage() {
               evaluation, and deployment. My work focuses on turning fragmented
               enterprise systems into reliable AI products and platforms.
             </p>
-
             <p>
-              I am also a doctoral researcher in AI safety, focused on why AI
-              systems break in real deployments and how to build systems that
-              don&apos;t.
+              Alongside my engineering work, I conduct doctoral and independent
+              research in artificial intelligence, focusing on AI safety,
+              behavioral reliability, machine understanding, and the formation
+              of internal world models.
             </p>
           </div>
         </Container>
@@ -271,33 +271,88 @@ export default function ResumePage() {
           </div>
         </Container>
       </section>
-
       <section className={styles.section}>
         <Container>
           <div className={styles.twoColumnHeader}>
             <div>
-              <p className={styles.eyebrow}>Research</p>
+              <p className={styles.eyebrow}>Doctoral Research</p>
 
               <h2>Evaluating the Security of AI-Generated Code</h2>
             </div>
 
             <div className={styles.projectCopy}>
               <p className={styles.lead}>
-                A quantitative study using a custom scoring framework.
+                A quantitative investigation into the security and behavioral
+                reliability of AI-generated software.
               </p>
 
               <p>
-                My doctoral research develops a hybrid vulnerability scoring
-                framework combining OWASP, CVSS, and LLM-specific behavioral
-                metrics.
+                My doctoral research examines security vulnerabilities in
+                AI-generated code through a structured quantitative comparison
+                of AI-generated and human-written software artifacts.
               </p>
 
               <p>
-                The research examines why large language models produce insecure
-                or unreliable code, how those risks can be measured
-                systematically, and how structured prompting frameworks reduce
-                vulnerability rates in production-deployed systems.
+                The study uses a hybrid vulnerability scoring framework
+                incorporating OWASP Top 10 classifications, CVSS 3.1 severity
+                scoring, and LLM-specific behavioral considerations to
+                systematically evaluate security outcomes.
               </p>
+
+              <p className={styles.tech}>
+                AI Safety · Secure Software Engineering · Quantitative Research
+                · Vulnerability Analysis · OWASP · CVSS 3.1
+              </p>
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      <section className={styles.altSection}>
+        <Container>
+          <div className={styles.twoColumnHeader}>
+            <div>
+              <p className={styles.eyebrow}>Independent Research</p>
+
+              <h2>Understanding the World in Words</h2>
+            </div>
+
+            <div className={styles.projectCopy}>
+              <p className={styles.lead}>
+                An empirical investigation into the sufficiency of linguistic
+                information for emergent world models.
+              </p>
+
+              <p>
+                This independent research investigates whether artificial
+                intelligence systems can develop functional representations of
+                environments through linguistic information alone, without
+                direct sensory experience.
+              </p>
+
+              <p>
+                The study uses a controlled 2 × 2 factorial experimental design
+                to isolate the effects of information modality and information
+                completeness on world-model formation in simulated environments.
+              </p>
+
+              <p>
+                The proposed evaluation combines predictive accuracy,
+                out-of-distribution generalization, internal representation
+                probing, causal interventions, and learning efficiency to
+                examine whether successful behavior is supported by coherent
+                internal representations.
+              </p>
+
+              <p className={styles.tech}>
+                Machine Learning · World Models · Representation Learning ·
+                Symbol Grounding · Experimental Design · Model Interpretability
+              </p>
+
+              <Link href="/research" className={styles.textLink}>
+                Explore My Research
+                <span aria-hidden="true"> →</span>
+              </Link>
             </div>
           </div>
         </Container>
