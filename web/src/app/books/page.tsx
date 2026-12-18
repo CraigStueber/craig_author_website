@@ -8,7 +8,7 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: "Books",
   description:
-    "Books by Craig A. Stueber, including The Comfortable Apocalypse and The Automated Patient.",
+    "Books by Craig A. Stueber, including The Comfortable Apocalypse and Understanding the World in Words.",
 };
 
 export default function BooksPage() {
@@ -26,8 +26,8 @@ export default function BooksPage() {
 
           <p className={styles.introduction}>
             Craig A. Stueber writes about artificial intelligence, automation,
-            human judgment, and what happens when systems become capable of
-            doing more of the work that once required us.
+            human judgment, and what it means to understand the world in an age
+            of increasingly capable machines.
           </p>
         </Container>
       </section>
@@ -44,10 +44,11 @@ export default function BooksPage() {
           />
 
           <BookCard
-            title="The Automated Patient"
-            status="Currently Writing · Aiming for 2028"
-            description="An exploration of artificial intelligence in healthcare and what happens to judgment, responsibility, presence, and the relationship between patient and clinician when more of care can happen through machines."
-            href="/books/the-automated-patient"
+            title="Understanding the World in Words"
+            subtitle="Can Artificial Intelligence Understand What It Has Never Experienced?"
+            status="In Development · Aiming for 2028"
+            description="An exploration of language, experience, knowledge, and machine understanding. Developed alongside ongoing independent research, the book asks whether linguistic information alone can support meaningful representations of a world an artificial intelligence has never directly experienced."
+            href="/books/understanding-the-world-in-words"
           />
         </Container>
       </section>

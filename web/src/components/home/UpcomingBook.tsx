@@ -10,34 +10,39 @@ export default function UpcomingBook() {
       <Container>
         <div className={styles.inner}>
           <div className={styles.meta}>
-            <p className={styles.eyebrow}>Currently Writing</p>
+            <p className={styles.eyebrow}>In Development</p>
 
             <p className={styles.date}>Aiming for 2028</p>
           </div>
 
           <div className={styles.content}>
-            <h2 className={styles.title}>The Automated Patient</h2>
+            <h2 className={styles.title}>Understanding the World in Words</h2>
 
             <p className={styles.lead}>
-              What happens to care when the technology works?
+              Can Artificial Intelligence Understand What It Has Never
+              Experienced?
             </p>
 
             <p className={styles.description}>
-              <em>The Automated Patient</em> examines what happens as artificial
-              intelligence moves deeper into medicine: measuring symptoms,
-              documenting encounters, reading scans, offering emotional support,
-              and influencing consequential decisions.
+              <em>Understanding the World in Words</em> examines the
+              relationship between language, experience, knowledge, and
+              artificial intelligence. Can a machine develop meaningful
+              representations of a world it has encountered only through
+              descriptions?
             </p>
 
             <p className={styles.description}>
-              The question is not simply whether these systems are accurate or
-              useful. It is what happens to judgment, responsibility, presence,
-              and the relationship between patient and clinician when more of
-              care can happen without either of them fully participating.
+              Developed alongside ongoing independent research, the book
+              explores what it would mean for artificial intelligence to
+              understand the world, what evidence would support that claim, and
+              where the limits of learning through language may lie.
             </p>
 
-            <Link href="/books/the-automated-patient" className={styles.link}>
-              Learn about the project
+            <Link
+              href="/books/understanding-the-world-in-words"
+              className={styles.link}
+            >
+              Learn about the book
               <span aria-hidden="true"> →</span>
             </Link>
           </div>

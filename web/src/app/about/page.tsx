@@ -8,7 +8,7 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About Craig A. Stueber, author of The Comfortable Apocalypse and The Automated Patient.",
+    "About Craig A. Stueber, author of The Comfortable Apocalypse and Understanding the World in Words, engineer, and artificial intelligence researcher.",
 };
 
 export default function AboutPage() {
@@ -19,15 +19,15 @@ export default function AboutPage() {
           <p className={styles.eyebrow}>About Craig</p>
 
           <h1 className={styles.heading}>
-            I write about what happens to us when technology gets really good at
-            doing things for us.
+            I write about what artificial intelligence can do, what it might
+            understand, and what that means for us.
           </h1>
 
           <p className={styles.introduction}>
             I&apos;m Craig A. Stueber, an author, engineer, and researcher
-            interested in artificial intelligence, automation, human judgment,
-            and the increasingly complicated relationship between convenience
-            and agency.
+            interested in artificial intelligence, machine understanding, human
+            judgment, and the increasingly complicated relationship between
+            technology and human agency.
           </p>
         </Container>
       </section>
@@ -38,8 +38,8 @@ export default function AboutPage() {
             <p className={styles.eyebrow}>Why I Write</p>
 
             <h2>
-              I&apos;m less interested in whether technology can do something
-              than in what happens after it can.
+              I&apos;m interested in what technology can do, how it does it, and
+              what happens after it can.
             </h2>
           </div>
 
@@ -48,6 +48,7 @@ export default function AboutPage() {
               I came to these questions from inside technology, not from outside
               it.
             </p>
+
             <p>
               I&apos;m also autistic, and I&apos;m proud of that part of who I
               am. It shapes the way I see the world. I tend to notice systems,
@@ -55,8 +56,9 @@ export default function AboutPage() {
               pass over, and I often find myself asking why something works the
               way it does rather than simply accepting that it does. That
               perspective has influenced both the way I work as an engineer and
-              the questions I explore as a writer.
+              the questions I explore as a writer and researcher.
             </p>
+
             <p>
               I spend my professional life building software and working with
               increasingly capable artificial intelligence systems. I&apos;m
@@ -77,7 +79,25 @@ export default function AboutPage() {
               eventually act for us, what exactly do we want to remain ours?
             </p>
 
-            <p>Those questions are the reason I write.</p>
+            <p>
+              Alongside those questions, I find myself increasingly interested
+              in the nature of artificial intelligence itself. What has a
+              machine actually learned when it produces a correct answer? Can it
+              develop meaningful representations of a world it has never
+              directly experienced? And how would we know?
+            </p>
+
+            <p>
+              These questions connect my engineering work, my academic and
+              independent research, and my writing. I want to better understand
+              both the technology we are building and the ways it may change the
+              people who use it.
+            </p>
+
+            <p>
+              I do not write because I have all the answers. I write because I
+              think these questions deserve more careful consideration.
+            </p>
           </div>
         </Container>
       </section>
@@ -88,9 +108,9 @@ export default function AboutPage() {
             <p className={styles.eyebrow}>The Work</p>
 
             <h2>
-              Different subjects.
+              Understanding our machines.
               <br />
-              The same underlying question.
+              Understanding ourselves.
             </h2>
           </div>
 
@@ -119,20 +139,25 @@ export default function AboutPage() {
 
             <article className={styles.book}>
               <p className={styles.bookStatus}>
-                Currently Writing · Aiming for 2028
+                In Development · Aiming for 2028
               </p>
 
-              <h3>The Automated Patient</h3>
+              <h3>Understanding the World in Words</h3>
 
               <p>
-                My current project takes many of those questions into medicine.
-                It examines what happens to judgment, responsibility, presence,
-                and the patient-clinician relationship as artificial
-                intelligence becomes more capable of participating in care.
+                My second book turns toward the nature of artificial
+                intelligence itself. Developed alongside my ongoing independent
+                research, it explores whether machines can develop meaningful
+                representations of a world they have never directly experienced
+                and what it means for an artificial system to understand
+                something.
               </p>
 
-              <Link href="/books/the-automated-patient" className={styles.link}>
-                Explore the project
+              <Link
+                href="/books/understanding-the-world-in-words"
+                className={styles.link}
+              >
+                Explore the book
                 <span aria-hidden="true"> →</span>
               </Link>
             </article>
@@ -195,8 +220,8 @@ export default function AboutPage() {
           </h2>
 
           <p>
-            You can explore the books, follow new writing on the blog, or get in
-            touch directly.
+            You can explore the books, follow my ongoing research, read new
+            writing on the blog, or get in touch directly.
           </p>
 
           <div className={styles.actions}>
